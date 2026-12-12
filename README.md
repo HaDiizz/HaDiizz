@@ -26,10 +26,32 @@ Software Engineer focused on scalable web platforms, identity & API systems, and
 ---
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=HaDiizz&show_icons=true&theme=radical" alt="HaDiizz GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HaDiizz&theme=radical&layout=compact" alt="Top Languages" />
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://github-readme-stats.vercel.app/api?username=HaDiizz&show_icons=true&hide_rank=true&custom_title=GitHub%20Stats&bg_color=00000000&border_color=30363d&title_color=f0f6fc&text_color=9198a1&icon_color=58a6ff"
+    />
+    <img
+      height="190"
+      alt="HaDiizz GitHub Stats"
+      src="https://github-readme-stats.vercel.app/api?username=HaDiizz&show_icons=true&hide_rank=true&custom_title=GitHub%20Stats&bg_color=00000000&border_color=d0d7de&title_color=1f2328&text_color=656d76&icon_color=0969da"
+    />
+  </picture>
+  &nbsp;&nbsp;
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=HaDiizz&layout=compact&langs_count=8&custom_title=Top%20Languages&bg_color=00000000&border_color=30363d&title_color=f0f6fc&text_color=9198a1"
+    />
+    <img
+      height="190"
+      alt="Most Used Languages"
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=HaDiizz&layout=compact&langs_count=8&custom_title=Top%20Languages&bg_color=00000000&border_color=d0d7de&title_color=1f2328&text_color=656d76"
+    />
+  </picture>
 </div>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=HaDiizz&color=blueviolet" alt="Profile views" />
+  <br />
+  <img src="https://komarev.com/ghpvc/?username=HaDiizz&color=1f6feb&style=flat-square&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
